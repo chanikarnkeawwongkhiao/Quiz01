@@ -13,6 +13,6 @@ public class bmiTest {
         double height = 0;
         double bmi = weight / (height * height);
         System.out.println("IllegalArgumentException: Height and weight must be greater than 0");
-        // Add assertions here
+        
     }
 }
